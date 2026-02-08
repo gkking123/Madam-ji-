@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Propose Day ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hearts"></div>
+
+<div class="container">
+  <h1 class="title">Happy Propose Day 💍</h1>
+  <h2 class="typing">My Love, My Life, My Wife ❤️</h2>
+
+  <p class="message">
+    Tum meri zindagi ka sabse khoobsurat faisla ho.<br>
+    Har janam tumhi chahiye 💖
+  </p>
+
+  <button onclick="showProposal()">Will You Always Be Mine? 💍</button>
+
+  <div id="proposal">
+    <h1>💖 I Love You Forever 💖</h1>
+    <p>— Your Husband</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(120deg, #ff758c, #ff7eb3);
+  overflow: hidden;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  z-index: 2;
+  position: relative;
+}
+
+.title {
+  font-size: 3rem;
+  animation: fadeIn 2s ease;
+}
+
+.typing {
+  margin-top: 10px;
+  font-size: 1.5rem;
+  animation: slideUp 2s ease;
+}
+
+.message {
+  margin: 20px 0;
+  font-size: 1.2rem;
+  animation: fadeIn 3s ease;
+}
+
+button {
+  padding: 15px 30px;
+  border: none;
+  border-radius: 30px;
+  background: #fff;
+  color: #ff4f7a;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background: #ffe3ec;
+}
+
+#proposal {
+  display: none;
+  margin-top: 30px;
+  animation: zoomIn 1.5s ease;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes slideUp {
+  from {transform: translateY(30px); opacity: 0;}
+  to {transform: translateY(0); opacity: 1;}
+}
+
+@keyframes zoomIn {
+  from {transform: scale(0); opacity: 0;}
+  to {transform: scale(1); opacity: 1;}
+}
+
+/* Floating hearts */
+.hearts::before {
+  content: "❤️ 💕 💖 💗 💓 💞";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  animation: float 15s linear infinite;
+  font-size: 2rem;
+  opacity: 0.4;
+}
+
+@keyframes float {
+  from {transform: translateY(100%);}
+  to {transform: translateY(-100%);}
+}
+function showProposal() {
+  document.getElementById("proposal").style.display = "block";
+}
